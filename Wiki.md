@@ -16,6 +16,7 @@ Space = Jump
 left stick = move
 right stick = Look around
 R1 = Grab
+### Lore 
 R2 L2 = move hands
 ### Lore
 .. / .-- .. .-.. / ..-. .. -. -.. / -.-- --- ..- / -.-- --- ..- / .- .-. . / -. --- - / ... .- ...- .
