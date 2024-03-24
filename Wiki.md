@@ -6,7 +6,7 @@ Also <istestimone@Gmail.com>
 ### Story
 One day you as emem was just in bed watchin' news but then werid stuff happened news said cringe was taking memopolis ohno
 ### Emems backstory
-1st grade drop out with his Pivot basiccaly home in space its kinda like the pod in LBP
+1st grade drop out with his Pivot basiccaly home in space its kinda like the pod in LBP and in few events he goin to save tha worl- hol up why it always like that
 ### Controls
 ## Keyboard 
 Mouse = look around & Grab
@@ -15,8 +15,7 @@ Space = Jump
 ## Controller
 left stick = move
 right stick = Look around
-R1 = Grab
-### Lore 
+R1 = Grab 
 R2 L2 = move hands
 ### Lore
 .. / .-- .. .-.. / ..-. .. -. -.. / -.-- --- ..- / -.-- --- ..- / .- .-. . / -. --- - / ... .- ...- .
