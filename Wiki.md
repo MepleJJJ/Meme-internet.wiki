@@ -19,3 +19,15 @@ R1 = Grab
 R2 L2 = move hands
 ### Lore
 .. / .-- .. .-.. / ..-. .. -. -.. / -.-- --- ..- / -.-- --- ..- / .- .-. . / -. --- - / ... .- ...- .
+# now who is emem
+emem is the main charachter the man the you the player
+So now you know what role but his appearance
+its like a circular head with square torso an triangular feet no leg and floating spheres as hands
+# Art style
+its like GMod , Juice galaxy Crafty drawn and surreal flat bucket art style imma name it the |
+Grig style| :x:|
+Flat bucket| 👍  |
+okay i get it its a bad name 
+BTW the Grig style is 97% = Crafty 1% = Gmod surreal = 1% flat bucket = %1
+# Fun fact
+proggramers have been suffering from not knowing what to name stuff since computers were born until github gave us an ai that gives us names 
